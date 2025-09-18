@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+  <body>
+    <h1>Zoom OAuth Test</h1>
+    <a id="zoomAuth" href="#">Connect with Zoom</a>
+    <script>
+      const CLIENT_ID = "tRpSGb4SbCtfXZAIfYypw";
+      const REDIRECT_URI = encodeURIComponent(
+        window.location.origin + "/.netlify/functions/callback"
+      );
+      document.getElementById("zoomAuth").href =
+        "https://zoom.us/oauth/authorize" +
+        "?response_type=code" +
+        "&client_id=" + CLIENT_ID +
+        "&redirect_uri=" + REDIRECT_URI;
+    </script>
+  </body>
+</html>
